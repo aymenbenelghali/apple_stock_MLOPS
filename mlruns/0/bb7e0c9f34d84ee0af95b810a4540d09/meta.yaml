@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/aymen/OneDrive/Bureau/xgboost/mlruns/0/bb7e0c9f34d84ee0af95b810a4540d09/artifacts
+end_time: 1746217896128
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: bb7e0c9f34d84ee0af95b810a4540d09
+run_name: angry-pig-820
+run_uuid: bb7e0c9f34d84ee0af95b810a4540d09
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1746217794070
+status: 3
+tags: []
+user_id: aymen
